@@ -1,0 +1,35 @@
+# Secrets and local environment configuration
+.env
+.env*
+!.env.example
+
+# Python virtual environments
+.venv/
+venv/
+env/
+
+# Python caches and build output
+__pycache__/
+*.py[cod]
+*.egg-info/
+.pytest_cache/
+.mypy_cache/
+.ruff_cache/
+build/
+dist/
+
+# Local runtime data and generated reports
+*.db
+*.sqlite
+*.sqlite3
+data/
+artifacts/
+
+# IDE and operating-system files
+.vscode/
+.idea/
+.DS_Store
+Thumbs.db
+
+# Logs
+*.log

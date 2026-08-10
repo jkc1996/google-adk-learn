@@ -1,0 +1,12 @@
+.env
+.adk/
+artifacts/
+data/
+*.db
+*.db-shm
+*.db-wal
+__pycache__/
+.pytest_cache/
+.pytest-tmp/
+.test-output/
+*.py[cod]

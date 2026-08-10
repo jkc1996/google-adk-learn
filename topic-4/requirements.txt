@@ -1,0 +1,4 @@
+google-adk==2.6.2
+pytest
+pytest-asyncio
+python-dotenv

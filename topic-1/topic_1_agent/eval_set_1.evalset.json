@@ -1,0 +1,362 @@
+{
+  "eval_set_id": "eval_set_1",
+  "name": "eval_set_1",
+  "eval_cases": [
+    {
+      "eval_id": "Hello_",
+      "conversation": [
+        {
+          "invocation_id": "e-ee3b3d5d-0282-4c74-97da-fbebbf7fa063",
+          "user_content": {
+            "parts": [
+              {
+                "text": "Hello !"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Hello! I'm a store assistant for a deterministic sample catalog. I can help you find products and calculate order quotes.\n"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {},
+          "creation_timestamp": 1786006534.708502
+        },
+        {
+          "invocation_id": "e-04d1bc9a-9bc5-4968-b1ca-33b8297f4a1f",
+          "user_content": {
+            "parts": [
+              {
+                "text": "qoute price of 2 headphones please"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "I'm sorry, I couldn't find any headphones in the catalog. Please try a different product name or category.",
+                "thought_signature": "CuEBARFNMg8SM9B4Aqw2ddUHYc47oPFx4IHB6vQShusGpAzD-2nLkHIkx3weObZjaIpP9hzPgtCDAMTr8wIT1A1k06lLUIyR4Q1-O0yrISHrF-khJX4o-sJsOndtNLH4u1uoRq7CCKYNqILBkjcvgLxXdrQJzH7KJ7SBq4rdeedUvJA_yg0v9wAIrdTCogNn1iq5xXHtkFSRFJrSZl0NKhUHP651vF_OY-gL7-F1SHysMg8nPAdmAIlPONcX1Vbbg19StKEHMZ_1aoN0bNbLkVZoZZB_IiYZj73y4Spd0Y6PEfUP"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "store_assistant",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-f0036469-5437-49e5-ad09-aebface00fd4",
+                        "args": {
+                          "query": "headphones",
+                          "max_results": 3
+                        },
+                        "name": "search_catalog"
+                      },
+                      "thought_signature": "CswCARFNMg9H8_FApRuvivgw_TcZiCnpTa1vxX5uZNM1XRCJJxD1E2m3qj--2NfiiTewlfj8cgP9E51bzR5We-eEUqeO2d8J9HKkzw2qMay7ejh8q8YZSzJ-BYKnvTSktEhsTcLGrqkObYM2Pd1KbyQiZuUkZ-MmCKzZ01_ceS7otuC7UoE9jNrzGFkkAltH8l1hg0bKVjyHYMPNZc0Tv7bAH22zMMm5MX-CqE2-M1Sq5h9O-pq21FjxdjNAAjbjczTJhUIZmtnCCip_krgKKMTe7RZBzNPRekmTKdqXbpt-9n3NaMvPNetF3LHNZkipD4hqdtvAGd-8t0hdnNGgxyaGzTeVSGMEf3My4uon4Wdrk4dReYz665gow5TjXhcNidXptzXlehRJAUcSkrL6RXFW7Vaa30eFUg2AoTWVDNyuBBTbe8RJNbzSkZwJ3bE="
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "store_assistant",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-f0036469-5437-49e5-ad09-aebface00fd4",
+                        "name": "search_catalog",
+                        "response": {
+                          "status": "success",
+                          "query": "headphones",
+                          "match_count": 0,
+                          "matches": []
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1786006581.0662403
+        },
+        {
+          "invocation_id": "e-bf9dcf8c-3bee-41b1-a330-c0afd6e31d32",
+          "user_content": {
+            "parts": [
+              {
+                "text": "sorry i mean headset"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "I found one headset:\n\n*   Product ID: HD-300\n*   Name: USB-C Headset\n*   Category: audio\n*   Price: 49 USD\n\nWould you like a quote for this item? If so, how many would you like and do you have a discount code?"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "store_assistant",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-144af305-e3b0-447f-909d-6f88b792f289",
+                        "args": {
+                          "max_results": 3,
+                          "query": "headset"
+                        },
+                        "name": "search_catalog"
+                      },
+                      "thought_signature": "CqADARFNMg-P_fymYEqbWTROoMmjLOHY5vT48tiBvsj-Ef5giFG-nsXnkoNxJFWsXkM7QlR3Ga3YRBqf-a0x9MmHdGcFf3lJmoyST5AAzXWjlf1qrs-XYX8NkdNymmFmN2sBXvQP8dux0eN1IUEl0Mkrd58a0uI0GHL3V2gTsWXJzJ-EMxU7DqHUMQMZNf4OBvTa0EZsvxKiMBVC-JmfEYGAIXe9pFkLFuHCUsaXkEgPh_XRQmZr-ZwCxG9HI80aSZ10PHW_feujqL_VAkAAWcQQ1KgGsXmkq4o9cJuVH6K3W_uyAUJrpoHfR8TqS13PZRMibUOxE7mBKtU6_MegKdjdC8MEKUOZKlaXyXoSvZDof62acVeakfDkNcpgua-a1zCRPVjn1K3Fqtt46w-VfGw8K_Qj4F3OhontzlyHLy_YQh_yDR7ctjvvN2PQhQ9kWr6yFF2ZobiUd7VEpJa29YJL28-7cWs1GR7mtHBue-IvCu_CeKk3GozjOradRCckMC8OyFxKg9UW2cSiwmD970lIBk5Ny-eLrsfr8Ji3zZrAtbQ="
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "store_assistant",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-144af305-e3b0-447f-909d-6f88b792f289",
+                        "name": "search_catalog",
+                        "response": {
+                          "status": "success",
+                          "query": "headset",
+                          "match_count": 1,
+                          "matches": [
+                            {
+                              "product_id": "HD-300",
+                              "name": "USB-C Headset",
+                              "category": "audio",
+                              "price_usd": 49.0
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1786006629.955238
+        },
+        {
+          "invocation_id": "e-d730d9d3-24f1-42f4-9489-be410f2423c4",
+          "user_content": {
+            "parts": [
+              {
+                "text": "quote the price for 10 headsets with learn10 code and i also need 2 mouse"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "I found one mouse in the catalog:\n\n*   Product ID: MS-200\n*   Name: Wireless Mouse\n*   Category: mice\n*   Price: 34.50 USD\n\nWould you like a quote for 2 of these?"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "store_assistant",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-de4d1deb-e9c0-44cc-b76d-3513f1830b1a",
+                        "args": {
+                          "quantity": 10,
+                          "discount_code": "LEARN10",
+                          "product_id": "HD-300"
+                        },
+                        "name": "calculate_order_quote"
+                      },
+                      "thought_signature": "CvIDARFNMg9ijlwknTmFslQypuiwFj42o3-n5Gbvbo7eJzqNSDfJEjmel7NoitlT0KxTVqE7C_B3-kbH1byQfDOdombQFdqNXPi1OvxG3CfZNijn0rxzOXIVn4dpDlJra57IK06dRz2v54oS-7pWQjlFY7hzhTduB6fjwurdZnfxBSkp8_d_HWmb76dCgmWtz2zJAx2VcDyerbSgkETgETDwgct0WWxeJwKdu_m-tfdFi1ggnHpWcryWXVlbex8qrX_tbDCg9Vtnpa69bSYTvG8okX4TSGCGCWqwB2fHDSQo0meqjdjXvyS2UL2Ety3j2OekaL02Zep-IFHYLBHp1UA_YKXAAwXjLgysf3LGd6suhd1r9033SQbUjLIbIOdHNowQ5Bwr3ErbPT7n-xTbeoq7pw-6KHhq9g47r3aYOlvctxYncJxg9u97NyPAKpp0imTV3MyMWz3YBWvOp0LHZun98sTzTty4jSo8sVGJ9DUYCd4oQtQLBjDRLLsOXCnHZYm5oEaLyr9JtjZ1HO2p8Jz4VXTtbCDjrnDcQjvIaf4EzYuS4EbRcgPzWforWtkp2tp3zqknTID3UkQXlRghS0CJ-cLaPQF2rtCO7KTbxDFUgjjwqzBmHRuJi2Yg6Pu4dqXl4uFq9SQukL4PllAisDs-ZrfB"
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "store_assistant",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-de4d1deb-e9c0-44cc-b76d-3513f1830b1a",
+                        "name": "calculate_order_quote",
+                        "response": {
+                          "status": "success",
+                          "quote": {
+                            "product_id": "HD-300",
+                            "product_name": "USB-C Headset",
+                            "quantity": 10,
+                            "unit_price_usd": 49.0,
+                            "subtotal_usd": 490.0,
+                            "discount_code": "LEARN10",
+                            "discount_amount_usd": 49.0,
+                            "total_usd": 441.0
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              },
+              {
+                "author": "store_assistant",
+                "content": {
+                  "parts": [
+                    {
+                      "text": "Here's the quote for 10 USB-C Headsets with the 'LEARN10' discount:\n\n*   Product: USB-C Headset (HD-300)\n*   Quantity: 10\n*   Unit Price: 49 USD\n*   Subtotal: 490 USD\n*   Discount (LEARN10): 49 USD\n*   Total: 441 USD\n\nNow, let me search for \"mouse\" for you."
+                    },
+                    {
+                      "function_call": {
+                        "id": "adk-4c62e943-23f0-448d-8be2-0ae94e489d07",
+                        "args": {
+                          "max_results": 1,
+                          "query": "mouse"
+                        },
+                        "name": "search_catalog"
+                      }
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "store_assistant",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-4c62e943-23f0-448d-8be2-0ae94e489d07",
+                        "name": "search_catalog",
+                        "response": {
+                          "status": "success",
+                          "query": "mouse",
+                          "match_count": 1,
+                          "matches": [
+                            {
+                              "product_id": "MS-200",
+                              "name": "Wireless Mouse",
+                              "category": "mice",
+                              "price_usd": 34.5
+                            }
+                          ]
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1786006744.1471336
+        },
+        {
+          "invocation_id": "e-ae7e507c-f171-4f6f-84db-9809102ac8fd",
+          "user_content": {
+            "parts": [
+              {
+                "text": "yes please.. also gve me the total for all"
+              }
+            ],
+            "role": "user"
+          },
+          "final_response": {
+            "parts": [
+              {
+                "text": "Here's the quote for 2 Wireless Mice:\n\n*   Product: Wireless Mouse (MS-200)\n*   Quantity: 2\n*   Unit Price: 34.50 USD\n*   Subtotal: 69 USD\n*   Discount: 0 USD\n*   Total: 69 USD\n\nThe combined total for your order is:\n\n*   Headsets total: 441 USD\n*   Mice total: 69 USD\n*   **Overall Total: 510 USD**"
+              }
+            ],
+            "role": "model"
+          },
+          "intermediate_data": {
+            "invocation_events": [
+              {
+                "author": "store_assistant",
+                "content": {
+                  "parts": [
+                    {
+                      "function_call": {
+                        "id": "adk-ed225554-e472-4eb1-9a2b-c89bd9197646",
+                        "args": {
+                          "product_id": "MS-200",
+                          "quantity": 2,
+                          "discount_code": "NONE"
+                        },
+                        "name": "calculate_order_quote"
+                      },
+                      "thought_signature": "CqcEARFNMg867cUqaqq7JZ9-0nCUWiBtpL942vIXz000vjcUgr_nFLzUouUVvv09kFneBOAYXL-h9yU-C0wugaZgq31KuwG3Ul4ZQDamp1001Oq9dZfS8_4dpNqCtj_ViiK1cQnHuo8jBN8bB04DatDN_yd9qTVGKrhH2kRz164ehrczcb2hbYtswMphOuGkM_lzSwfmKOaAd1mgVWLu9AKAV5wDc4hZKNsGMKbfy3v-sTyFqY486HWW64gZxR9QMv-9WXWHeDas-GCesRUCqmMuUM9KgmBJaXsrW9QdwqzZUCgELXKblOSroiN1t280MmS42evaw07Fw3SsXGUrk-5SzHIL3DOTle-1j_tk1kr4HmU4kgMfjzW5C62guiRw7kaUEgGl_-6LluKQuzu-EUX0Y7-zzczjLngzAQxA7lg9Bd3Q0rESMZWs6zIbqrvdR3zjTeLDWPyz7Qq8JJVDY5ZiTFbNRCq8QWaJtTrhogx8Tp795aCtsRYm47Y_oDUtn6dNlXyp0Z2kkH6S0400hD4B8oxMbhl23QsWw6gE2MY7VqyqktyVnSa5adUlQw_vtGV2YeTs-0Bp8k_docY019qEe7zhf4e09d5OniaoBBEzWHrmxpdRqEbZ0VqwcvBaOX1HjJ3N4K1EGH_x4VfiiM4zNqbm-6_1NI768g0h408-taROXtpukFZoC_iy1-Mbd7Sy6J_P1YlmEOnHjJ9B9TF7ohlUN4QUQck="
+                    }
+                  ],
+                  "role": "model"
+                }
+              },
+              {
+                "author": "store_assistant",
+                "content": {
+                  "parts": [
+                    {
+                      "function_response": {
+                        "id": "adk-ed225554-e472-4eb1-9a2b-c89bd9197646",
+                        "name": "calculate_order_quote",
+                        "response": {
+                          "status": "success",
+                          "quote": {
+                            "product_id": "MS-200",
+                            "product_name": "Wireless Mouse",
+                            "quantity": 2,
+                            "unit_price_usd": 34.5,
+                            "subtotal_usd": 69.0,
+                            "discount_code": "NONE",
+                            "discount_amount_usd": 0.0,
+                            "total_usd": 69.0
+                          }
+                        }
+                      }
+                    }
+                  ],
+                  "role": "user"
+                }
+              }
+            ]
+          },
+          "creation_timestamp": 1786006780.8966503
+        }
+      ],
+      "session_input": {
+        "app_name": "topic_1_agent",
+        "user_id": "user"
+      },
+      "creation_timestamp": 1786006956.0140727
+    }
+  ],
+  "creation_timestamp": 1786006947.7049963
+}

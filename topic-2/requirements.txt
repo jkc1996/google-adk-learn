@@ -1,0 +1,4 @@
+google-adk[db]==2.6.2
+pytest
+python-dotenv
+
